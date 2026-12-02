@@ -229,7 +229,9 @@
             "swift"
           ],
           "platforms" : [
-            "iOS"
+            "iOS",
+            "iPadOS",
+            "Mac Catalyst"
           ],
           "tokens" : [
             {
@@ -369,6 +371,14 @@
               "kind" : "typeIdentifier",
               "preciseIdentifier" : "s:ScM",
               "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "attribute",
+              "text" : "@Sendable"
             },
             {
               "kind" : "text",

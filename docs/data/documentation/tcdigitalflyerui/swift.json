@@ -12,7 +12,7 @@
   },
   "kind" : "symbol",
   "metadata" : {
-    "externalID" : "s:m:s:e:s:Si16TCDigitalFlyerUIE2idSivp",
+    "externalID" : "s:m:s:e:s:SDs:16TCDigitalFlyerUI20DefaultInitializableP",
     "modules" : [
       {
         "name" : "TCDigitalFlyerUI"
@@ -33,12 +33,12 @@
   ],
   "topicSections" : [
     {
-      "anchor" : "Extended-Structures",
+      "anchor" : "Extended-Enumerations",
       "generated" : true,
       "identifiers" : [
-        "doc:\/\/tcdigitalflyerui.TCDigitalFlyerUI\/documentation\/TCDigitalFlyerUI\/Swift\/Int"
+        "doc:\/\/tcdigitalflyerui.TCDigitalFlyerUI\/documentation\/TCDigitalFlyerUI\/Swift\/Optional"
       ],
-      "title" : "Extended Structures"
+      "title" : "Extended Enumerations"
     }
   ],
   "variants" : [
@@ -88,7 +88,7 @@
   "type" : "topic",
   "url" : "\/documentation\/tcdigitalflyerui\/swift"
 },
-"doc://tcdigitalflyerui.TCDigitalFlyerUI/documentation/TCDigitalFlyerUI/Swift/Int": {
+"doc://tcdigitalflyerui.TCDigitalFlyerUI/documentation/TCDigitalFlyerUI/Swift/Optional": {
   "abstract" : [
 
   ],
@@ -103,22 +103,22 @@
     },
     {
       "kind" : "identifier",
-      "preciseIdentifier" : "s:Si",
-      "text" : "Int"
+      "preciseIdentifier" : "s:Sq",
+      "text" : "Optional"
     }
   ],
-  "identifier" : "doc:\/\/tcdigitalflyerui.TCDigitalFlyerUI\/documentation\/TCDigitalFlyerUI\/Swift\/Int",
+  "identifier" : "doc:\/\/tcdigitalflyerui.TCDigitalFlyerUI\/documentation\/TCDigitalFlyerUI\/Swift\/Optional",
   "kind" : "symbol",
   "navigatorTitle" : [
     {
       "kind" : "identifier",
-      "text" : "Int"
+      "text" : "Optional"
     }
   ],
   "role" : "symbol",
-  "title" : "Int",
+  "title" : "Optional",
   "type" : "topic",
-  "url" : "\/documentation\/tcdigitalflyerui\/swift\/int"
+  "url" : "\/documentation\/tcdigitalflyerui\/swift\/optional"
 }
 }
 }

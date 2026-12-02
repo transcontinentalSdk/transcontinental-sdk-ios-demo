@@ -472,6 +472,14 @@
   ],
   "topicSections" : [
     {
+      "anchor" : "Protocols",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/tcdigitalflyerui.TCDigitalFlyerUI\/documentation\/TCDigitalFlyerUI\/DefaultInitializable"
+      ],
+      "title" : "Protocols"
+    },
+    {
       "anchor" : "Structures",
       "generated" : true,
       "identifiers" : [
@@ -495,8 +503,7 @@
       "generated" : true,
       "identifiers" : [
         "doc:\/\/tcdigitalflyerui.TCDigitalFlyerUI\/documentation\/TCDigitalFlyerUI\/Swift",
-        "doc:\/\/tcdigitalflyerui.TCDigitalFlyerUI\/documentation\/TCDigitalFlyerUI\/SwiftUICore",
-        "doc:\/\/tcdigitalflyerui.TCDigitalFlyerUI\/documentation\/TCDigitalFlyerUI\/TCDigitalFlyer"
+        "doc:\/\/tcdigitalflyerui.TCDigitalFlyerUI\/documentation\/TCDigitalFlyerUI\/SwiftUICore"
       ],
       "title" : "Extended Modules"
     }
@@ -702,6 +709,37 @@
   "title" : "DefaultButtonStyle",
   "type" : "topic",
   "url" : "\/documentation\/tcdigitalflyerui\/defaultbuttonstyle"
+},
+"doc://tcdigitalflyerui.TCDigitalFlyerUI/documentation/TCDigitalFlyerUI/DefaultInitializable": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DefaultInitializable"
+    }
+  ],
+  "identifier" : "doc:\/\/tcdigitalflyerui.TCDigitalFlyerUI\/documentation\/TCDigitalFlyerUI\/DefaultInitializable",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DefaultInitializable"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DefaultInitializable",
+  "type" : "topic",
+  "url" : "\/documentation\/tcdigitalflyerui\/defaultinitializable"
 },
 "doc://tcdigitalflyerui.TCDigitalFlyerUI/documentation/TCDigitalFlyerUI/FlyerFilterStyle": {
   "abstract" : [
@@ -1123,17 +1161,6 @@
   "title" : "SwiftUICore",
   "type" : "topic",
   "url" : "\/documentation\/tcdigitalflyerui\/swiftuicore"
-},
-"doc://tcdigitalflyerui.TCDigitalFlyerUI/documentation/TCDigitalFlyerUI/TCDigitalFlyer": {
-  "abstract" : [
-
-  ],
-  "identifier" : "doc:\/\/tcdigitalflyerui.TCDigitalFlyerUI\/documentation\/TCDigitalFlyerUI\/TCDigitalFlyer",
-  "kind" : "symbol",
-  "role" : "collection",
-  "title" : "TCDigitalFlyer",
-  "type" : "topic",
-  "url" : "\/documentation\/tcdigitalflyerui\/tcdigitalflyer"
 },
 "https://github.com/transcontinentalSdk/transcontinental-sdk-ios": {
   "identifier" : "https:\/\/github.com\/transcontinentalSdk\/transcontinental-sdk-ios",
